@@ -3,7 +3,7 @@ $name = "Tithi";
 $course = "BCA";
 $technology = "PHP";
 
-echo "<h1>Welcome to My PHP Project</h1>";
+echo "<h1>My Automatic PHP CI/CD Deployment</h1>";
 echo "<h2>Hello, $name!</h2>";
 echo "<p>Course: $course</p>";
 echo "<p>Technology: $technology</p>";
